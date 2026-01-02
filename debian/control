@@ -1,7 +1,8 @@
 Source: chromium
 Section: web
 Priority: optional
-Maintainer: Debian Chromium Team <chromium@packages.debian.org>
+Maintainer: Yufei Miao <miao1381106@gmail.com>
+XSBC-Original-Maintainer: Debian Chromium Team <chromium@packages.debian.org>
 Uploaders:
  Andres Salomon <dilinger@debian.org>,
  Timothy Pearson <tpearson@raptorengineering.com>,
@@ -20,8 +21,8 @@ Build-Depends:
  clang-format-19:native,
  libclang-rt-19-dev,
  libc++-19-dev,
- rustc-web:any (>= 1.84),
- libstd-rust-dev (>= 1.84),
+ rustc:any (>= 1.75),
+ libstd-rust-dev (>= 1.75),
  bindgen:native,
  python3:any,
  pkgconf,
